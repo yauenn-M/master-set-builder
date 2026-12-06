@@ -25,7 +25,7 @@ window.PDF_CONFIG = {
   /* ---------- 2. PLACEHOLDER SIZE (mm) ---------- */
   widthMm: 63,             // 63 = standard card width
   heightMm: 88,            // 88 = standard card height
-  paddingMm: 5,            // space between the edge and the text
+  paddingMm: 3,            // space between the edge and the text
   // The number of placeholders per row is worked out automatically.
 
   /* ---------- 3. CUT LINE, COLORS & FONT ---------- */
@@ -47,7 +47,7 @@ window.PDF_CONFIG = {
 
   /* ---------- 5. TEXT SIZES (points; bigger number = bigger text) ---------- */
   //sizes: { name: 13, set: 8, number: 12, rarity: 8, artist: 8, id: 7, shop: 7 },
-   sizes: { name: 13, set: 8, number: 12},
+   sizes: { name: 9, set: 7, number: 9},
 
   /* ---------- 6. CHECKLIST ---------- */
   listTitle: "Master Set Checklist",   // shown under your shop name
