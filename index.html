@@ -189,7 +189,7 @@ $('clear').onclick=()=>{owned.clear();save();render()};
 /* ---------- 8. PRINT SHEET TEMPLATES ---------- */
 const F={ // every item you can put in config.js layout
  name:c=>c.name,set:c=>c.set.name,number:c=>c.number+'/'+c.set.printedTotal,rarity:c=>c.rarity||'',artist:c=>c.artist||'',id:c=>c.id,
- shop:()=>C.shopName,
+ //shop:()=>C.shopName,
  symbol:c=>`<img src="${c.set.images.symbol}" alt="">`,
  logo:()=>C.logoUrl?`<img src="${C.logoUrl}" alt="">`:''
 };
