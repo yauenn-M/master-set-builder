@@ -16,7 +16,7 @@
 window.SITE_CONFIG = {
 
   /* ---------- 1. SHOP NAME & SITE TEXT ---------- */
-  shopName: "My Card Shop",                    // also usable on the PDF (add "shop" in pdf-config.js)
+  shopName: "Confused Lizard PH",                    // also usable on the PDF (add "shop" in pdf-config.js)
   title: "Master Set Placeholder Builder",     // big title at the top of the site
   subtitle: "Pick a master set, tick what you own, then download your placeholders.",
 
